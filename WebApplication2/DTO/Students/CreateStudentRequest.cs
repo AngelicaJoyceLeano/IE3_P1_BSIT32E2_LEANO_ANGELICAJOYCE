@@ -16,7 +16,7 @@ namespace IE3_P1.DTO.Students
         public string Email { get; set; } = default!;
 
         [Required]
-        public Gender Gender { get; set; }
+        public string Gender { get; set; }
 
         public int CourseId { get; set; }
     }
